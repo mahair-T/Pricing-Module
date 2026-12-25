@@ -1,10 +1,10 @@
 {
-  "training_timestamp_utc": "2026-12-24T12:04:52.853042+00:00",
-  "domestic_records": 39093,
+  "training_timestamp_utc": "2026-12-25T11:55:07.590550+00:00",
+  "domestic_records": 39094,
   "domestic_lanes": 293,
-  "domestic_date_range": "2020-03-06 \u2192 2026-12-14",
-  "overall_mae": 0.6532,
-  "overall_r2": 0.4134,
-  "port_records": 50334,
-  "port_training_date": "2026-12-20"
+  "domestic_date_range": "2020-03-06 \u2192 2026-12-22",
+  "overall_mae": 0.632,
+  "overall_r2": -0.1972,
+  "port_records": 50385,
+  "port_training_date": "2026-12-22"
 }

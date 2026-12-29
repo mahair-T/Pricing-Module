@@ -1,10 +1,10 @@
 {
-  "training_timestamp_utc": "2026-12-28T13:52:08.696196+00:00",
-  "domestic_records": 39095,
+  "training_timestamp_utc": "2026-12-29T13:16:05.163439+00:00",
+  "domestic_records": 39096,
   "domestic_lanes": 293,
   "domestic_date_range": "2020-03-06 \u2192 2026-12-23",
-  "overall_mae": 0.6259,
-  "overall_r2": -0.1659,
-  "port_records": 50476,
+  "overall_mae": 0.6234,
+  "overall_r2": -0.158,
+  "port_records": 50547,
   "port_training_date": "2026-12-27"
 }
